@@ -1,0 +1,35 @@
+{
+  "name": "sdf-2d",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run build:tokens && bun run build:wasm && bunx shadow-cljs watch app",
+    "serve": "python3 -m http.server 4173 -d resources/public",
+    "build": "bun run build:tokens && bun run build:wasm && bunx shadow-cljs release app",
+    "build:tokens": "style-dictionary build --config style-dictionary.config.mjs",
+    "build:wasm": "mkdir -p resources/public/wasm && zig build-exe zig/sdf.zig -target wasm32-freestanding -rdynamic -O ReleaseSmall -fno-entry -femit-bin=resources/public/wasm/sdf.wasm",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "server": "bun run src/server/index.ts",
+    "client": "vite"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.0.0",
+    "hono": "^4.12.15",
+    "pixi.js": "^7.4.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/addon-interactions": "^8.6.14",
+    "@storybook/react-vite": "^8.6.14",
+    "@vitejs/plugin-react": "^6.0.1",
+    "shadow-cljs": "^2.28.20",
+    "storybook": "^8.6.14",
+    "style-dictionary": "^4.3.3",
+    "typescript": "^5.8.3",
+    "vite": "^8.0.10"
+  }
+}

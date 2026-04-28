@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDF Motion Lab | Hono + Vite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/client/style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div class="app-container">
+        <aside class="sidebar">
+          <div class="brand">
+            <h2 style="font-weight: 800; letter-spacing: -0.02em;">SDF LAB</h2>
+            <p style="font-size: 0.75rem; color: var(--color-text-dim);">Zig WASM + PixiJS Engine</p>
+          </div>
+          
+          <div class="metric-row">
+            <div class="metric-card">
+              <span class="metric-label">Engine</span>
+              <span class="metric-value">WASM</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Renderer</span>
+              <span class="metric-value">WebGL</span>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>Field Intensity</label>
+            <input type="range" id="intensity" min="0.1" max="1" step="0.01" value="0.66">
+          </div>
+          
+          <div class="control-group">
+            <label>Softness</label>
+            <input type="range" id="softness" min="0.05" max="0.5" step="0.01" value="0.2">
+          </div>
+
+          <div class="info-box" style="margin-top: auto; font-size: 0.8rem; color: var(--color-text-dim);">
+            <p>Using CSS Grid for shell orchestration. PixiJS handles the fragment field via Zig-calculated distance metrics.</p>
+          </div>
+        </aside>
+
+        <header class="header">
+          <div class="status">
+            <span style="display: inline-block; width: 8px; height: 8px; background: var(--color-accent); border-radius: 50%; margin-right: 0.5rem;"></span>
+            <span style="font-size: 0.75rem; text-transform: uppercase; font-weight: 600;">System Active</span>
+          </div>
+          <nav style="display: flex; gap: 1.5rem; font-size: 0.85rem; font-weight: 600;">
+            <a href="#" style="color: var(--color-accent); text-decoration: none;">Experiment 01</a>
+            <a href="#" style="color: var(--color-text-dim); text-decoration: none;">Docs</a>
+          </nav>
+        </header>
+
+        <main class="stage-container" id="pixi-mount">
+          <!-- PixiJS Canvas will be injected here -->
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-bg-canvas: oklch(0.99 0.01 252);
+  --color-bg-surface: oklch(0.97 0.01 248);
+  --color-bg-elevated: oklch(0.94 0.01 246);
+  --color-text-strong: oklch(0.18 0.02 252);
+  --color-text-soft: oklch(0.42 0.02 255);
+  --color-text-muted: oklch(0.62 0.02 255);
+  --color-accent-lime: oklch(0.78 0.18 132);
+  --color-accent-ice: oklch(0.65 0.12 228);
+  --color-accent-ember: oklch(0.68 0.16 38);
+  --color-line-subtle: oklch(0.92 0.01 248);
+  --color-line-strong: oklch(0.86 0.02 236);
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --radius-sm: 0.4rem;
+  --radius-md: 0.8rem;
+  --radius-lg: 1.2rem;
+  --radius-pill: 999px;
+  --font-display: "Sora", sans-serif;
+  --font-body: "Public Sans", sans-serif;
+  --font-mono: "Azeret Mono", monospace;
+}
